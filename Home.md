@@ -4,7 +4,7 @@
 Learn KuberNetes
 <br>
 <br>
-# 👪 구성원
+# 👪 구성원<br>
 | [김재연](https://github.com/getsoss)<br>                                                                                                                     
 | [문병현](https://github.com/MBH992)
 <br>
